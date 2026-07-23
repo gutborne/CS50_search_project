@@ -4,13 +4,32 @@
         <title>Search</title>
     </head>
     <body>
-        <form action="https://www.google.com/search">
-            <input type="text" name="q">
-            <input type="submit" value="Google Search">
-            <input type="submit" value="I'm feeling lucky" name="btnI">
-            <input type="hidden" name="hl" value="en">
-        </form>
-        <a href="image_search.html">images</a>
-        <a href="advanced_search.html">advanced search</search>
+        
+        <nav>
+            <a href="image_search.html">images</a>
+            <a href="advanced_search.html">advanced search</search>
+        </nav>
+        
+        <main>
+            <form action="https://www.google.com/search">
+                <label for="search" area-label="search"></label>
+                <input type="text" name="q">
+                <input 
+                    type="hidden" 
+                    name="hl" 
+                    value="en"
+                >   
+                <div class="buttons">
+                    <button type="submit">Google Search</button>
+                    <button
+                        type="submit" 
+                        name="btnI"
+                        value="I'm feeling lucky">
+                        I'm feeling lucky
+                    </button>
+                    
+                </div>
+            </form>
+        </main>
     </body>
 </html>
