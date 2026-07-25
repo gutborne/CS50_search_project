@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+    </head>
+    <body>
+        <div style="position: relative; height: 600px; background-color: aqua;"><!-- ancestor A -->
+          <div style="height: 200px; background-color: pink;"><!--sibling of the ancestor B-->
+          </div>
+          <div style="background-color: brown; height: 300px;"><!-- ancestor B (static) -->
+            <div style="position: absolute; top: 0; left: 0; height: 200px; background-color: orange;">
+              I'm positioned relative to A, not B
+            </div>
+          </div>
+        </div>
+    </body>
+</html>

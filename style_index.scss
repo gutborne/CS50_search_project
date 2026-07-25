@@ -1,0 +1,30 @@
+$color: cyan;
+$font: arial, sans-serif;
+
+body{
+    background-color: #22242a;
+}
+
+#nav_links{
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    background-color: orange;
+    font-family: $font;
+    a{
+        color: #e3e3e3;
+        padding-top: 12px;
+        padding-right: 11px;
+        text-decoration: none;
+        line-height: 24px;
+        font-size: 13px;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+}
+
+main{
+    position: relative;
+    bottom: -100px;
+}

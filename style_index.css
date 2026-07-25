@@ -1,0 +1,29 @@
+body {
+  background-color: #22242a;
+}
+
+#nav_links {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  background-color: orange;
+  font-family: arial, sans-serif;
+}
+#nav_links a {
+  color: #e3e3e3;
+  padding-top: 12px;
+  padding-right: 11px;
+  text-decoration: none;
+  line-height: 24px;
+  font-size: 13px;
+}
+#nav_links a:hover {
+  text-decoration: underline;
+}
+
+main {
+  position: relative;
+  bottom: -100px;
+}
+
+/*# sourceMappingURL=style_index.css.map */
