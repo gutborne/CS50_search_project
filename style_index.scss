@@ -1,15 +1,20 @@
-$color: cyan;
+$bcg_color_search_bar: #4d5156; //background color 
 $font: arial, sans-serif;
+$display1: inline-block;
 
 body{
+    color: #e8e8e8;
+    margin: 0;
+    padding: 0;
     background-color: #22242a;
+    height: 100%;
+    width: 100%;
 }
 
 #nav_links{
     display: flex;
     justify-content: flex-end;
     width: 100%;
-    background-color: orange;
     font-family: $font;
     a{
         color: #e3e3e3;
@@ -24,7 +29,56 @@ body{
     }
 }
 
-main{
-    position: relative;
-    bottom: -100px;
+#google_logo{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    img{
+        max-height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+        width: auto;
+    }
 }
+
+
+form{
+    .parent_container1{
+        height: 50px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    #magnifier{
+        width: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top-left-radius: 26px;
+        border-bottom-left-radius: 26px;
+        background-color: $bcg_color_search_bar;
+    }
+    input[type="text"]{
+        color: #e8eaed;
+        line-height: 22px;
+        width: 600px;
+        font: 16px Google Sans, Arial, sans-serif;
+        background-color: $bcg_color_search_bar;
+        border-top-right-radius: 26px;
+        border-bottom-right-radius: 26px;
+        border: 8px solid transparent;
+        outline: none; //controls the outline when clicking on an input type text
+    }
+    
+
+    .buttons{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+}
+
+

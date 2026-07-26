@@ -1,12 +1,16 @@
 body {
+  color: #e8e8e8;
+  margin: 0;
+  padding: 0;
   background-color: #22242a;
+  height: 100%;
+  width: 100%;
 }
 
 #nav_links {
   display: flex;
   justify-content: flex-end;
   width: 100%;
-  background-color: orange;
   font-family: arial, sans-serif;
 }
 #nav_links a {
@@ -21,9 +25,50 @@ body {
   text-decoration: underline;
 }
 
-main {
-  position: relative;
-  bottom: -100px;
+#google_logo {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px;
+}
+#google_logo img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  width: auto;
+}
+
+form .parent_container1 {
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+form #magnifier {
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 26px;
+  border-bottom-left-radius: 26px;
+  background-color: #4d5156;
+}
+form input[type=text] {
+  color: #e8eaed;
+  line-height: 22px;
+  width: 600px;
+  font: 16px Google Sans, Arial, sans-serif;
+  background-color: #4d5156;
+  border-top-right-radius: 26px;
+  border-bottom-right-radius: 26px;
+  border: 8px solid transparent;
+  outline: none;
+}
+form .buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
 }
 
 /*# sourceMappingURL=style_index.css.map */
