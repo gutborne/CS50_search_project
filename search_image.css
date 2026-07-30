@@ -1,0 +1,102 @@
+body {
+  display: block;
+  color: #e8e8e8;
+  margin: 0;
+  padding: 0;
+  background-color: #22242a;
+  height: 100%;
+  min-width: 400px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+#nav_links {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+#nav_links a {
+  color: #e3e3e3;
+  padding-top: 12px;
+  padding-right: 11px;
+  text-decoration: none;
+  line-height: 24px;
+  font-size: 13px;
+}
+#nav_links a:hover {
+  text-decoration: underline;
+}
+
+#google_logo {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px;
+}
+#google_logo img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  width: auto;
+}
+
+#image_span {
+  color: #4285f4;
+  font: 16px/16px Arial, sans-serif;
+  position: relative;
+  left: 105px;
+  bottom: 10px;
+  white-space: nowrap;
+}
+
+form .parent_container1 {
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+form #magnifier {
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 26px;
+  border-bottom-left-radius: 26px;
+  background-color: #4d5156;
+}
+form input[type=text] {
+  color: #e8eaed;
+  line-height: 22px;
+  min-width: 500px;
+  font: 16px Google Sans, Arial, sans-serif;
+  background-color: #4d5156;
+  border-top-right-radius: 26px;
+  border-bottom-right-radius: 26px;
+  border: 8px solid transparent;
+  outline: none;
+}
+form .buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  height: 70px;
+  padding-top: 18px;
+}
+form .buttons button[type=submit] {
+  background-color: #303134;
+  border: 1px solid #303134;
+  border-radius: 8px;
+  color: #e8eaed;
+  font-family: Google Sans, Arial, sans-serif;
+  height: 36px;
+  padding: 0px 16px;
+  margin: 11px 4px;
+  cursor: pointer;
+  min-width: 54px;
+}
+form .buttons button[type=submit]:hover {
+  border: 1px solid #5f6368;
+}
+
+/*# sourceMappingURL=search_image.css.map */

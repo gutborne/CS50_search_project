@@ -4,15 +4,30 @@
         <title>
             image search
         </title>
-    </head>
+        <link rel="stylesheet" href="search_image.css">
+    </head> 
     <body>
-        <nav>
+        <nav id="nav_links">
             <a href="index.html">google search</a>
         </nav>
-        
+        <div id="google_logo">
+            <img 
+                src="google_logo.png" 
+                alt="google logo" 
+                width="272" 
+                height="92"
+            >
+            <span id="image_span">images</span>
+        </div>
         <main>
             <form action="https://www.google.com/search">
-                <input type="text" name="q">
+                <div class="parent_container1">
+                    <div id="magnifier">
+                        <img src="magnifier3.png" alt="google logo" width="20" height="20">
+                    </div>
+                    <label for="search" area-label="search"></label>
+                    <input type="text" name="q" id="search">
+                </div>
                 <input 
                     type="hidden" 
                     name="hl" 
@@ -23,10 +38,29 @@
                     name="tbm" 
                     value="isch"
                 >
-                <button type="submit">
-                    Google Search
-                </button>
+                <div class="buttons">
+                    <button type="submit">
+                        Google Search
+                    </button>
+                </div>
             </form>
         </main>
+        <footer>
+            <div id="country_name">
+                Brazil
+            </div>
+            <div class="footer_links">
+                <nav id="right_links">
+                    <a>About</a>
+                    <a>Advertising</a>
+                    <a>Business</a>
+                    <a>How Search works</a>
+                </nav>
+                <nav id="left_links">
+                    <a>Privacy</a>
+                    <a>Terms</a>
+                </nav>
+            </div>
+        </footer>
     </body>
 </html>

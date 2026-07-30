@@ -1,21 +1,22 @@
 $bcg_color_search_bar: #4d5156; //background color 
-$font: arial, sans-serif;
 $display1: inline-block;
-
+$font1: Google Sans, Arial, sans-serif;
 body{
+    display: block;
     color: #e8e8e8;
     margin: 0;
     padding: 0;
     background-color: #22242a;
     height: 100%;
     width: 100%;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
 }
 
 #nav_links{
     display: flex;
     justify-content: flex-end;
     width: 100%;
-    font-family: $font;
     a{
         color: #e3e3e3;
         padding-top: 12px;
@@ -63,8 +64,8 @@ form{
     input[type="text"]{
         color: #e8eaed;
         line-height: 22px;
-        width: 600px;
-        font: 16px Google Sans, Arial, sans-serif;
+        min-width: 500px;
+        font: 16px $font1;
         background-color: $bcg_color_search_bar;
         border-top-right-radius: 26px;
         border-bottom-right-radius: 26px;
@@ -77,8 +78,58 @@ form{
         display: flex;
         flex-direction: row;
         justify-content: center;
+        height: 70px;
+        padding-top: 18px;
+        button[type="submit"]{
+            background-color: #303134;
+            border: 1px solid #303134;
+            border-radius: 8px;
+            color: #e8eaed;
+            font-family: $font1;
+            height: 36px;
+            padding: 0px 16px;
+            margin: 11px 4px;
+            cursor: pointer;
+            min-width: 54px;
+        }
+        button[type="submit"]:hover{
+            border: 1px solid #5f6368;
+        }
     }
-    
 }
 
+#area_to_switch_language{
+    text-align: center;
+    height: 93px;
+    position: relative;
+    bottom: -30px;
+}
+footer{
+    justify-content: space-evenly;
+    position: relative;
+    background: #16171a;
+    #country_name{
+        padding: 15px 30px;
+        border-bottom: 1px solid #444746;
+    }
 
+    .footer_links{
+        height: 46px;
+        justify-content: space-evenly;
+        display: flex;  
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+    #right_links{
+        a{
+            padding: 15px;
+        }
+    }
+    #left_links{
+        a{
+            padding: 15px;
+        }
+    }
+}
