@@ -4,47 +4,66 @@
         <title>
             Advanced search
         </title>
+        <link rel="stylesheet" href="advanced_search.css">
     </head>
     <body>
-        <nav>
-            <a href="index.html">google search</a>
+        <nav id="nav_links">
+            <a href="index.html">
+                <div id="google_logo">
+                    <img 
+                        src="google_logo.png" 
+                        alt="google logo"
+                        width="90" 
+                        height="29"
+                    >
+                </div>
+            </a>
         </nav>
 
         <main>
-            <h4>advanced search</h4>
-            <h3>Find pages with: </h3>
-            <form action="https://www.google.com/search">
-                <label for="all_these_words">All these words:</label>
-                <input 
-                    type="text" 
-                    name="as_q" 
-                    id="all_these_words"
-                >
-                
-                <label for="exact_word_phrase">This exact word or phrase:</label>
-                <input 
-                    type="text" 
-                    name="as_epq"
-                    id="exact_word_phrase" 
-                >
-                
-                <label for="any_of_these_words">Any of these words:</label>
-                <input 
-                    type="text" 
-                    name="as_oq" 
-                    id="any_of_these_words"
-                >
-                
-                <label for="none_of_these_words">none of these words:</label>
-                <input 
-                    type="text" 
-                    name="as_eq" 
-                    id="none_of_these_words"
-                >
-                <button type="submit">
-                    Advanced Search
-                </button>
-            </form>
+            <div id="main_area">
+                <h1 class="h1-1">Advanced search</h1>
+                <h2 class="h2-1">Find pages with: </h2>
+                <form action="https://www.google.com/search">
+                    <div class="parent_container">
+                        <label for="all_these_words">All these words:</label>
+                        <input 
+                            type="text" 
+                            name="as_q" 
+                            id="all_these_words"
+                        >
+                    </div>
+                    <div class="parent_container">
+                        <label for="exact_word_phrase">This exact word or phrase:</label>
+                        <input 
+                            type="text" 
+                            name="as_epq"
+                            id="exact_word_phrase" 
+                        >
+                    </div>
+                    <div class="parent_container">
+                        <label for="any_of_these_words">Any of these words:</label>
+                        <input 
+                            type="text" 
+                            name="as_oq" 
+                            id="any_of_these_words"
+                        >
+                    </div>
+                    <div class="parent_container">
+                        <label for="none_of_these_words">None of these words:</label>
+                        <input 
+                            type="text" 
+                            name="as_eq" 
+                            id="none_of_these_words"
+                        >
+                    </div>
+                    <div id="button_area">
+                        <button type="submit">
+                            Advanced Search
+                        </button>
+                    </div>
+                </form>
+            </div>
         </main>
     </body>
 </html>
