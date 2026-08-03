@@ -1,14 +1,18 @@
 $bcg_color_search_bar: #4d5156;
 $font1: Google Sans, Arial, sans-serif;
-
+html, body{
+    min-width: 400px;
+    overflow-x: auto;
+}
 body{
-    display: block;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
     color: #e8e8e8;
     margin: 0;
     padding: 0;
     background-color: #22242a;
-    height: 100%;
-    min-width: 400px;
     font-size: 14px;
     font-family: Arial, sans-serif;
 }
@@ -103,3 +107,62 @@ form{
         }
     }
 }
+
+#area_to_apply_flex_grow{
+    flex-grow: 1;
+    text-align: center;
+    height: 99px;
+    position: relative;
+    bottom: -30px;
+}
+
+footer{
+    position: relative;
+    background: #16171a;
+   
+    #country_name{
+        font-size: 15px;
+        padding: 15px 30px;
+        border-bottom: 1px solid #444746;
+    }
+    
+    .footer_links{
+        padding: 0 20px;
+        display: flex;
+        min-height: 46px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        /*
+        flex-direction: row;
+        */
+    }
+    
+
+    .right_links, .left_links{
+        a{
+            text-decoration: none;
+            margin: 15px;
+            color: #e8e8e8;
+            font-size: 14px;
+        }        
+        a:hover{
+            text-decoration: underline;
+        }
+    }
+    @media(max-width: 450px){
+        #how_to_search{
+            display: block;
+            text-align: center;
+        }
+        .footer_links{
+            display: grid;
+            justify-self: center;
+        }
+        
+        .left_links{
+            text-align: center;
+        }
+    }
+    
+} 
