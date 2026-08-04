@@ -61,6 +61,7 @@ form .parent_container1 {
   display: flex;
   flex-direction: row;
   justify-content: center;
+  margin: 0 10dvw;
 }
 form #magnifier {
   width: 50px;
@@ -74,7 +75,8 @@ form #magnifier {
 form input[type=text] {
   color: #e8eaed;
   line-height: 22px;
-  min-width: 500px;
+  width: 100%;
+  max-width: 484px;
   font: 16px Google Sans, Arial, sans-serif;
   background-color: #4d5156;
   border-top-right-radius: 26px;

@@ -63,6 +63,7 @@ form{
         display: flex;
         flex-direction: row;
         justify-content: center;
+        margin: 0 10dvw;
     }
     #magnifier{
         width: 50px;
@@ -76,7 +77,8 @@ form{
     input[type="text"]{
         color: #e8eaed;
         line-height: 22px;
-        min-width: 500px;
+        width: 100%;
+        max-width: 484px;
         font: 16px $font1;
         background-color: $bcg_color_search_bar;
         border-top-right-radius: 26px;
