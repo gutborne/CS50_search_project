@@ -52,9 +52,19 @@ main {
   font-weight: 400;
 }
 
+@media (min-width: 700px) and (min-height: 1000px) {
+  main {
+    justify-content: center;
+  }
+}
+@media (min-width: 541px) and (max-width: 1200px) {
+  button {
+    margin-right: 20%;
+  }
+}
 form {
   width: 100%;
-  max-width: 40dvw;
+  max-width: 55dvw;
 }
 
 .parent_container {
