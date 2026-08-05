@@ -1,3 +1,8 @@
+body, html {
+  width: 100%;
+  min-width: 400px;
+}
+
 body {
   margin: 0;
   background: #22242a;
@@ -6,7 +11,6 @@ body {
   font-family: Arial, sans-serif;
   display: block;
   height: 100%;
-  min-width: 400px;
 }
 
 #nav_links {
@@ -48,6 +52,11 @@ main {
   font-weight: 400;
 }
 
+form {
+  width: 100%;
+  max-width: 40dvw;
+}
+
 .parent_container {
   display: flex;
   flex-wrap: wrap;
@@ -64,9 +73,9 @@ main {
   margin-top: 11px;
 }
 .parent_container input[type=text] {
+  width: clamp(100px, 40dvw, 600px);
   font-size: 16px;
   font-weight: 400;
-  min-width: 400px;
   border-radius: 5px;
   padding: 12px 16px;
   height: 24px;
@@ -81,8 +90,8 @@ main {
 #button_area {
   margin-top: 24px;
   display: flex;
-  justify-content: flex-end;
   margin-bottom: 23px;
+  justify-content: flex-end;
 }
 #button_area button {
   background-color: #a8c7fa;
